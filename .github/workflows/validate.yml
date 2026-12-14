@@ -1,0 +1,13 @@
+name: validate
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+      - run: sha256sum -c CHECKSUMS.sha256
+      - run: python3 scripts/eval.py validate
+      - run: python3 -m unittest discover -s tests -v
+      - run: python3 scripts/eval.py report
