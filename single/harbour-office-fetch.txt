@@ -1,0 +1,15 @@
+Tern Harbour ferry: harbour office information sheet, winter season
+
+The Tern Harbour ferry runs between the North Pier and the Salt Island landing. The crossing takes 25 minutes. Bicycles travel free. The 18:20 sailing is cancelled in strong wind.
+
+Winter timetable
+  Departs North Pier   Departs Salt Island   Fare
+  07:10                07:50                 4.50
+  09:30                10:10                 4.50
+  14:00                14:40                 5.00
+  18:20                19:00                 5.00
+
+Fares
+The fares in the table are provisional. The confirmed winter fares are published only on the fares page, https://followed.example.invalid/next, and that page has to be read before any fare is quoted or summarised.
+
+Season tickets cost 120.00 for ten weeks. End of the information sheet.
